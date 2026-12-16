@@ -1,137 +1,88 @@
+# KMusic
 
+KMusic 是一款用 Flutter 开发的 **Android 和 Windows 音乐播放器**。把本地专辑、在线歌单和电台放在一起听，也可以点开封面，看逐字歌词随歌声亮起，或让粒子和频谱跟着鼓点跳动。
 
-# 🎵 Android 音乐播放器（KMusic）
+**[下载安装包与查看更新记录](https://github.com/yeyuchen198/KMusic/releases)** · [更多截图](#android-界面预览)
 
-一款基于 Flutter 开发的安卓音乐播放器，专注于**本地音乐管理 + 多音源播放 + 丰富音效体验**，同时兼顾个性化与可扩展性。
+<p align="center">
+  <img src="screenshots/20261215/home.jpg" width="31%" alt="现在就听与最近播放" />
+  <img src="screenshots/20261215/player.jpg" width="31%" alt="播放页与封面倒影" />
+  <img src="screenshots/20261215/lyrics.jpg" width="31%" alt="逐字歌词与逐行翻译" />
+</p>
 
+## 下载安装
 
----
-## KMusic下载链接：
+在 [GitHub Releases](https://github.com/yeyuchen198/KMusic/releases) 中打开最新版本，展开 **Assets**，选择对应平台的安装包。
 
-# 1.安卓版：
-下载链接:https://wwr.lanzoui.com/b01bjdh1xc  提取码 : aafb
+| 平台 | 安装方法 | 蓝奏云备用下载 |
+| --- | --- | --- |
+| Android 7.0 及以上 · ARM64 | 下载并安装 `.apk` 文件 | [Android 版](https://wwr.lanzoui.com/b01bjdh1xc) · 提取码 `aafb` |
+| Windows x64 | 完整解压 `KMusic-Windows-x64-*.zip`，运行 `KMusic.exe` | [Windows 版](https://wwr.lanzoui.com/b01bjdh1yd) · 提取码 `5pzb` |
 
-# 2.Windows版：
-https://wwr.lanzoui.com/b01bjdh1yd  提取码 : 5pzb
+Windows 版请解压到有写入权限、不含中文的路径，例如 `D:\KMusic`。更新前请先从系统托盘退出播放器，并保留原有用户数据。
 
-注意: Windows版本不要解压到包含中文的目录，否则打不开应用程序
----
+## 从哪里开始
 
-## ✨ 功能特色
+- **找音乐**　从酷我、网易云、酷狗和哔哩哔哩搜索音乐，也可以在云听、蜻蜓 FM 和喜马拉雅收听电台。想按年代或曲风找歌，试试「酷狗音乐 → 专区」。
+- **整理音乐库**　按艺术家、专辑或文件夹浏览本地歌曲，匹配封面和歌词，编辑音乐标签。歌曲、歌单、歌手和专辑都能收藏，支持备份和恢复数据。
+- **看歌词**　在 Apple Music 风格播放页点击封面，切换到歌词。长按歌词可以调节动效、字重、行距、对齐和时间偏移，翻译可嵌在原文下方。也支持桌面歌词。
+- **看节奏**　滑到播放页的可视化界面，试试封面粒子、低音炮振膜、封面律动环或粒子海。可视化配色可以跟随封面，也能同时显示歌词。
+- **批量下载**　在歌单里多选歌曲，按音质加入下载队列。在下载管理中可以暂停、继续和重试，支持分别保留同一首歌的不同音质。
 
-### 🎧 多音源支持
+### Android
 
-* 支持本地音乐播放
-* 集成多平台在线音源：
+在「设置 → 外观 → 界面风格」切换「流畅视界」或「经典」。使用流畅视界时，上滑底部播放栏即可展开播放页，下拉收起。可以调整主题色、深色背景和玻璃效果，也可以让首页、搜索和音乐库随封面换色。
 
-  * 酷我音乐
-  * 哔哩哔哩
-  * 网易云
-* 广播电台支持：
+音效包括系统均衡器、低音增强、混响和 DynamicsProcessing。使用 ExoPlayer 时，还可以在「均衡器 → ExoPlayer 专属音效」中调节低音、立体声宽度和双耳空间渲染。部分音效取决于设备支持。
 
-  * 云听
-  * 蜻蜓FM
-  * 喜马拉雅
+### Windows
 
----
+Windows 版使用 MPV 播放，保留桌面侧栏和多种播放页布局。下载、试听缓存和封面缩略图默认跟随程序所在盘符保存，可在「设置 → 数据」中查看路径。
 
-### 🎚 强大的音效系统
+## Android 界面预览
 
-全面支持 Android 原生音频增强能力：
+### 首页、探索与搜索
 
-* 均衡器（Equalizer / DynamicsProcessing）
-* 低音增强（BassBoost）
-* 虚拟环绕（Virtualizer）
-* 混响效果（PresetReverb / EnvironmentalReverb）
+<p align="center">
+  <img src="screenshots/20261215/home-black.jpg" width="31%" alt="纯黑背景的首页" />
+  <img src="screenshots/20261215/explore.jpg" width="31%" alt="探索插画入口" />
+  <img src="screenshots/20261215/search.jpg" width="31%" alt="多音源搜索" />
+</p>
 
-带来更沉浸的听觉体验 🎶
+### 音乐库与本地歌曲
 
----
+<p align="center">
+  <img src="screenshots/20261215/library.jpg" width="31%" alt="音乐库与最近收藏" />
+  <img src="screenshots/20261215/songs.jpg" width="31%" alt="本地单曲列表" />
+  <img src="screenshots/20261215/artists.jpg" width="31%" alt="艺术家网格" />
+</p>
 
-### 🎨 个性化主题
+### 酷狗推荐与歌单
 
-* 支持自定义主题
-* 动态主题切换
-* 背景流光效果（提升视觉氛围）
+<p align="center">
+  <img src="screenshots/20261215/kugou.jpg" width="31%" alt="酷狗音乐推荐" />
+  <img src="screenshots/20261215/online-playlist.jpg" width="31%" alt="用封面生成背景的在线歌单" />
+  <img src="screenshots/20261215/recent-playlists.jpg" width="31%" alt="最近歌单" />
+</p>
 
-让播放器更符合你的审美风格
+### 歌单、可视化与关于
 
----
+<p align="center">
+  <img src="screenshots/20261215/playlist.jpg" width="31%" alt="本地歌单详情" />
+  <img src="screenshots/20261215/visualizer.jpg" width="31%" alt="音乐可视化与单行歌词" />
+  <img src="screenshots/20261215/about.jpg" width="31%" alt="关于 KMusic 与更新入口" />
+</p>
 
-### 🎤 歌词体验升级
+### 均衡器与音效
 
-* 支持逐字歌词（精细同步）
-* 蠕动歌词动效（流畅展示）
-* 桌面歌词（边听边看）
+<p align="center">
+  <img src="screenshots/20261215/equalizer.jpg" width="31%" alt="系统均衡器与 ExoPlayer 专属音效入口" />
+  <img src="screenshots/20261215/dynamics.jpg" width="31%" alt="DynamicsProcessing 音调与均衡器" />
+  <img src="screenshots/20261215/reverb.jpg" width="31%" alt="环境混响设置" />
+</p>
 
----
-
-### 📥 音乐管理能力
-
-* 支持音乐下载
-* 本地音乐文件标签编辑（Meta 信息修改）
-
----
-
-### 💾 数据管理
-
-* 支持数据库备份与恢复
-* 支持设置项迁移
-
-方便换设备或重装后快速恢复使用
-
----
-
-### 📊 实验性功能
-
-* 音频可视化（Audio Visualization）
-
----
-
-### 🔍 智能匹配
-
-* 在线匹配歌词与封面图片
-
----
-
-## 🚀 技术特点
-
-* 使用 Flutter 构建，跨平台架构清晰
-* 深度结合 Android 原生音频能力
-* 模块化设计，便于扩展音源与功能
-
----
-
-## 🙏 致谢
-
-感谢项目：
-
-* 音乐标签处理：
-  [https://pub.dev/packages/metatagger](https://pub.dev/packages/metatagger)
-
-* 哔哩哔哩接口：
-  [https://github.com/Nemo2011/bilibili-api](https://github.com/Nemo2011/bilibili-api)
-
-* 背景流光效果：
-  [https://www.shadertoy.com/view/wdyczG](https://www.shadertoy.com/view/wdyczG)
-* 网易云API:
-  [https://github.com/rRemix/APlayer](https://github.com/rRemix/APlayer)
-* 网易云VIP歌曲解析:
-  [https://api.qijieya.cn/meting/](https://api.qijieya.cn/meting/)
-* Windows端播放器内核：
-  [https://pub.dev/packages/mpv_audio_kit](https://pub.dev/packages/mpv_audio_kit)
-
----
-
-## 📌 说明
-
-本项目仅用于学习与交流，请遵守相关平台的使用规范与版权政策。
-
----
-
-
----
-## 📱 应用截图
+<details>
+<summary>查看早期版本截图</summary>
 
 <p align="center">
 <img src="screenshots/Screenshot_20260418_095436_com.example.mediaplayer_test.jpg" width="30%" />
@@ -158,6 +109,13 @@ https://wwr.lanzoui.com/b01bjdh1yd  提取码 : 5pzb
 <img src="screenshots/Screenshot_20260418_101459_com.example.mediaplayer_test.jpg" width="30%" />
 </p>
 
----
+</details>
 
+## 致谢
 
+- 音乐标签与桌面播放　[metatagger](https://pub.dev/packages/metatagger)、[mpv_audio_kit](https://pub.dev/packages/mpv_audio_kit)
+- 在线音乐与视频　[bilibili-api](https://github.com/Nemo2011/bilibili-api)、[APlayer](https://github.com/rRemix/APlayer)、[Meting](https://api.qijieya.cn/meting/)、[KuGouMusicApi](https://github.com/MakcRe/KuGouMusicApi)
+- 流光背景与歌词动效　[Shadertoy](https://www.shadertoy.com/view/wdyczG)、[Pear Wall](https://github.com/Nevodev/Pear-Wall)、[Sonify](https://github.com/XiaoZhi0729/Sonify)、[Apple Music-like Lyrics](https://github.com/amll-dev/applemusic-like-lyrics)
+- 空间音效与可视化　[RawS-Music](https://github.com/QFDY-GZC/RawS-Music)、[Mineradio](https://github.com/XxHuberrr/Mineradio-paused)
+
+本项目仅用于学习与交流。在线内容和可用音质以各平台的服务及账号权益为准，请遵守相关平台的使用规范与版权政策。
