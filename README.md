@@ -2,7 +2,7 @@
 
 KMusic 是一款用 Flutter 开发的 **Android 和 Windows 音乐播放器**。把本地专辑、在线歌单和电台放在一起听，也可以点开封面，看逐字歌词随歌声亮起，或让粒子和频谱跟着鼓点跳动。
 
-**[下载安装包与查看更新记录](https://github.com/yeyuchen198/KMusic/releases)** · [更多截图](#android-界面预览)
+**[下载安装包与查看更新记录](https://github.com/yeyuchen198/KMusic/releases)** · [Android 截图](#android-界面预览) · [Windows 截图](#windows-界面预览)
 
 <p align="center">
   <img src="screenshots/20261215/home.jpg" width="31%" alt="现在就听与最近播放" />
@@ -110,6 +110,60 @@ Windows 版使用 MPV 播放，保留桌面侧栏和多种播放页布局。下�
 </p>
 
 </details>
+
+## Windows 界面预览
+
+### 播放页与双语歌词
+
+封面和歌词并排显示，背景随专辑封面换色。点击截图可查看原图。
+
+<p align="center">
+  <a href="screenshots/20261216/player.png"><img src="screenshots/20261216/player.png" width="98%" alt="Windows 播放页，绿色流光背景、封面倒影与双语歌词" /></a>
+</p>
+
+播放控件展开时可以切歌或拖动进度条，收起后只保留封面、歌词和播放进度。
+
+<p align="center">
+  <a href="screenshots/20261216/player-controls.png"><img src="screenshots/20261216/player-controls.png" width="48%" alt="播放控件展开，显示进度条和播放按钮" /></a>
+  <a href="screenshots/20261216/player-lyrics.png"><img src="screenshots/20261216/player-lyrics.png" width="48%" alt="播放控件收起，显示英文歌词和中文翻译" /></a>
+</p>
+
+### 本地音乐、收藏与下载
+
+<p align="center">
+  <a href="screenshots/20261216/artists.png"><img src="screenshots/20261216/artists.png" width="48%" alt="浅色主题下的本地艺术家网格" /></a>
+  <a href="screenshots/20261216/songs-dark.png"><img src="screenshots/20261216/songs-dark.png" width="48%" alt="深色主题下的本地单曲列表" /></a>
+</p>
+
+<p align="center">
+  <a href="screenshots/20261216/favorites.png"><img src="screenshots/20261216/favorites.png" width="48%" alt="我的收藏，按歌曲、歌单、歌手和专辑分类" /></a>
+  <a href="screenshots/20261216/downloads.png"><img src="screenshots/20261216/downloads.png" width="48%" alt="下载管理，查看下载任务和已完成的歌曲" /></a>
+</p>
+
+### 在线音乐与电台
+
+<p align="center">
+  <a href="screenshots/20261216/kugou.png"><img src="screenshots/20261216/kugou.png" width="48%" alt="酷狗音乐推荐歌单" /></a>
+  <a href="screenshots/20261216/kugou-zones.png"><img src="screenshots/20261216/kugou-zones.png" width="48%" alt="酷狗音乐专区，按曲风、地区和年代浏览" /></a>
+</p>
+
+<p align="center">
+  <a href="screenshots/20261216/kugou-search.png"><img src="screenshots/20261216/kugou-search.png" width="48%" alt="酷狗音乐搜索结果" /></a>
+  <a href="screenshots/20261216/netease-charts.png"><img src="screenshots/20261216/netease-charts.png" width="48%" alt="网易云音乐榜单" /></a>
+</p>
+
+<p align="center">
+  <a href="screenshots/20261216/bilibili.png"><img src="screenshots/20261216/bilibili.png" width="48%" alt="哔哩哔哩视频搜索结果" /></a>
+  <a href="screenshots/20261216/radio.png"><img src="screenshots/20261216/radio.png" width="48%" alt="电台搜索与 AsiaFM 频道列表" /></a>
+</p>
+
+### 音效设置
+
+可以选用内置预设，也可以调节 10 段均衡器并保存自己的配置。
+
+<p align="center">
+  <a href="screenshots/20261216/equalizer.png"><img src="screenshots/20261216/equalizer.png" width="98%" alt="Windows 音效设置，包含均衡器、音量、速度和音调调节" /></a>
+</p>
 
 ## 致谢
 
